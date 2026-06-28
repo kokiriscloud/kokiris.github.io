@@ -1,0 +1,14 @@
+---
+title: Hosting problem
+date: 2026-06-28 07:26:00
+informational: true
+pin: false
+section: issue
+resolved: false
+severity: down
+affected:
+  - KCH (Hébergement Cloud Kokiris) sur Gravelines 
+---
+
+Un incident est en cours sur un des serveurs du cluster. Le serveur est localisé à Gravelines.
+Un technicien OVH est en cours d'intervention.
