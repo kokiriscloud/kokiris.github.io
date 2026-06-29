@@ -8,6 +8,7 @@ resolved: false
 severity: down
 affected:
   - KCH (Hébergement Cloud Kokiris) sur Gravelines 
+resolvedWhen: 2026-06-28 19:00
 ---
 
 Un incident est en cours sur un des serveurs du cluster. Le serveur est localisé à Gravelines.
